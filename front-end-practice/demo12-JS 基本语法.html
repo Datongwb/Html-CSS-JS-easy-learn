@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript 基础语法</title>
+</head>
+<body>
+    <script>
+        var x;
+        let y = 10;
+        const PI = 3.1415926;
+        console.log(x, y, PI);
+        let name = "看我干爆计算机成为计算机大神";
+        console.log(name);
+        let empty_value = null;
+        console.log(empty_value);
+
+        // 条件语句
+        let age = 20;
+        if(age >=18){
+            console.log("你已满18岁可以上网")
+        }else{
+            console.log("你还未满18岁，请由家长陪同")
+        }
+        // let time = 11;
+        // if(time<12){
+        //     alert("早上好，请注意起床")
+        // }else if(time=12){
+        //     alert("中午好，请注意吃饭")
+        // }else{
+        //     alert("下午好，请注意睡觉")
+        // }
+
+        // 循环语句
+        console.log("For 循坏");
+        for(let i = 1; i < 11; i++){
+           console.log(i); 
+        }
+        console.log("Wile 循环");
+        let count = 1;
+        while(count < 11){
+            console.log(count);
+            count++;
+        }
+
+        console.log("循环关键字");
+        for(var i = 0; i < 10; i++){
+            if(i ==3){
+                continue;
+            }
+            else if(i ==7){
+                break;
+            }
+            console.log(i);
+        }
+    </script>
+</body>
+</html>

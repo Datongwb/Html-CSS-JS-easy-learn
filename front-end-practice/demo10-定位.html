@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>定位</title>
+
+    <style>
+        .box1 {
+            background-color: rgb(133, 133, 231);
+            height: 400px;
+        }
+        .box-normal {
+            width: 80px;
+            height: 80px;
+            background-color: brown;
+        }
+        .box-relative {
+            width: 80px;
+            height: 80px;
+            background-color: blueviolet;
+            /* 设置定位为相对定位 */
+            position: relative;
+            /* 设置左边距为 200 像素 */
+            left: 200px;
+            /* 设置上边距为 200 像素 */
+            top: 200px;
+        }
+ 
+        .box2 {
+            background-color: burlywood;
+            height: 400px;
+        }
+        .box-absolute {
+            width: 80px;
+            height: 80px;
+            background-color: aqua;
+            /* 设置定位为绝对定位 */
+            position: absolute;
+            /* 设置左边距为 100 像素 */
+            left: 100px;
+        }
+ 
+        .box-fixed {
+            background-color: rgb(105, 61, 61);
+            display: inline-block;
+            border-style: solid;
+            border-color: chocolate;
+            border-width: 20px;
+            padding: 30px;
+            /* 设置定位为固定定位 */
+            position: fixed;
+            /* 设置右边距为 0 像素 */
+            right: 0;
+            /* 设置上边距为 500 像素 */
+            top: 500px;
+        }
+    </style> 
+</head>
+<body>
+    <h1>相对定位</h1>
+    <div class="box1">
+        <div class="box-normal"></div>
+        <div class="box-relative"></div>
+        <div class="box-normal"></div>
+    </div><br><br>
+
+    <h1>绝对定位</h1>
+    <div class="box2">
+        <div class="box-normal"></div>
+        <div class="box-absolute"></div>
+        <div class="box-normal"></div>
+    </div><br><br>
+
+    <!-- 固定定位是相对于浏览器页面不会发生移动 -->
+    <h1>固定定位</h1>
+    <div class="box-fixed">澳门葡京</div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!-- table.js -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>表格的增删改查</title>
+    <style>
+        /* 定义表格样式，设置宽度为100%，边框合并，上边距为20px */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        /* 定义表格单元格（表头和单元格）的边框、文本对齐方式和内边距 */
+        th, td {
+            border: 1px solid #ddd;
+            text-align: center;
+            padding: 8px;
+        }
+
+        /* 定义按钮样式，设置左边距为5px */
+        button {
+            margin-left: 5px;
+        }
+        /* 重新定义表头样式，设置背景颜色为#ddd */
+        th {
+            background-color: #ddd;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="text-align: center;">表格的增删改查</h1>
+    <button onclick="addRow()">新增数据</button>
+    <table id="table">
+        <tr>
+            <th>姓名</th>
+            <th>联系方式</th>
+            <th>兴趣爱好</th>
+            <th>操作</th>
+        </tr>
+        <tr>
+            <td>钢铁雄心</td>
+            <td>13812345678</td>
+            <td>羽毛球</td>
+            <td>
+                <button onclick="editRow(this)">编辑</button><button onclick="deleteRow(this)">删除</button>
+            </td>
+        </tr>
+    </table>
+    <script src="./JS/table.js"></script>
+</body>
+</html>

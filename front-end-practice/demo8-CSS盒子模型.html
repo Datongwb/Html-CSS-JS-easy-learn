@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS 盒子模型</title>
+
+    <style>
+        .demo {
+            background-color: brown;
+            display: inline-block;
+            border: 5px solid blue;
+            font-weight: 600;
+            /* 内边距 */
+            padding: 30px;
+            /* 外边距 */
+            margin: 40px;   
+        }
+        .border-demo1 {
+            background-color: blueviolet;
+            width: 200px;
+            height: 150px;
+            border-style: solid dashed dotted double;
+            border-width: 10px;
+            border-color: yellowgreen;
+        }
+        .border-demo2 {
+            background-color: aqua;
+            width: 150px;
+            height: 100px;
+            border-left-color: bisque;
+            border-left-style: solid;
+            border-left-width: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="demo" >欢迎使用Fitten Code</div><hr>
+    <div class="border-demo1">这是一个边框示例</div><br>
+    <div class="border-demo2">这是另一个边框示例</div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS 常用属性</title>
+
+    <style>
+        /* 块级元素复制的话会出现在新行 */
+        .block {
+            background-color: forestgreen;
+            width: 150px;
+            height: 50px;
+        }
+        /* 行内元素无法定义宽高 */
+        .inline {
+            background-color: brown;
+        }
+        /* 行内块元素可以自定义宽高，如果复制的话会出现在同一行 */
+        .inline-block {
+            width: 200px;
+        }
+        /* 转换行内元素的关键词display */
+        .div-inline {
+            display: inline;
+            background-color: blueviolet;
+        }
+        /* 转换行内块元素 */
+        .span-inline-block {
+            display: inline-block;
+            background-color: bisque;
+            width: 300px;
+            height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="font: bolder 50px 'KaiTi';">这是一个font符合属性示例</h1>
+    <p style="line-height: 40px">老巷的檐角总挂着一缕风，裹着青石板的湿凉与墙缝里野菊的香。王阿婆坐在门槛上择菜，竹篮边卧着打盹的橘猫，尾巴偶尔扫过砖缝里冒头的苔藓。卖糖人的老汉推着吱呀作响的车走过，拨浪鼓的脆响惊飞了檐下筑巢的燕子，却惊不醒墙根下晒暖的老狗。老巷的檐角总挂着一缕风，常年不散。那风里裹着青石板浸了半辈的湿凉，混着墙缝里野菊的淡香，还藏着巷口老槐树落了又生的絮语。王阿婆坐在朱漆斑驳的门槛上择菜，竹篮里的青菜带着晨露，水珠滚落在砖缝里，洇出一小片深色，恰好润着几丛冒头的苔藓。竹篮边卧着打盹的橘猫，琥珀色的眼睛半眯着，尾巴有一搭没一搭地扫过地面，惊得苔藓间的小蚂蚁慌忙逃窜。
+    风卷着糖香钻进窗棂，落在阿婆刚纳好的鞋底上。她抬头望了望檐角摇曳的蛛网，网住了半片夕阳。远处传来放学孩童的笑闹，橘猫终于抬眼，看风把一片落叶吹到它的爪边，那是秋来的第一份信。卖糖人的老汉推着吱呀作响的木车走过，红漆车身上糊着的糖纸在风里翻飞。他手腕轻转，拨浪鼓的脆响便在巷子里荡开，惊飞了檐下筑巢的燕子，却惊不醒墙根下晒暖的老狗——它耷拉着耳朵，爪子压着片刚落的槐叶，睡得正沉。风卷着甜腻的糖香钻进窗棂，落在阿婆膝头刚纳好的鞋底上，针脚间的棉线都沾了几分甜意。阿婆抬头望了望檐角摇曳的蛛网，夕阳斜斜坠下，竟被那张网兜住了半片金辉。远处传来放学孩童的笑闹，竹蜻蜓的影子掠过墙面。橘猫终于抬眼，看风把一片泛黄的槐叶吹到它的爪边，叶尖还带着秋的凉意，那是季节递来的第一份信。阿婆抬手拢了拢鬓边的白发，风又卷着野菊香掠过，老巷的黄昏便在这香气里慢慢沉了下来。
+    </p>
+
+    <div class="block">这是一个块级元素</div>
+    <div class="block">这是一个块级元素</div>
+    <span class="inline">这是一个行内元素</span>
+    <span class="inline">这是一个行内元素</span>
+    <img src="lizijia.png" alt="" class="inline-block">
+    <img src="lizijia.png" alt="" class="inline-block">
+    <img src="lizijia.png" alt="" class="inline-block">
+    <h2>display</h2>
+    <div class="div-inline">这是一个转换成行内元素的div标签</div><br><br>
+    <span class="span-inline-block">这是一个转换成行内块元素的span标签</span>
+</body>
+</html>
